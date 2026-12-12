@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+Enter First Number:
+<input type="number" id="a"><br><br>
+
+Enter Second Number:
+<input type="number" id="b"><br><br>
+
+<button onclick="add()">Addition</button>
+<button onclick="sub()">Subtraction</button>
+<button onclick="mul()">Multiplication</button>
+<button onclick="div()">Division</button>
+
+<h3 id="result">Result:</h3>
+
+<script>
+function add() {
+    result.innerHTML = "Result: " + (Number(a.value) + Number(b.value));
+}
+
+function sub() {
+    result.innerHTML = "Result: " + (Number(a.value) - Number(b.value));
+}
+
+function mul() {
+    result.innerHTML = "Result: " + (Number(a.value) * Number(b.value));
+}
+
+function div() {
+    if (Number(b.value) == 0)
+        result.innerHTML = "Cannot divide by zero";
+    else
+        result.innerHTML = "Result: " + (Number(a.value) / Number(b.value));
+}
+</script>
+
+</body>
+</html>
